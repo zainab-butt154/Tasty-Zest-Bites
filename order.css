@@ -1,0 +1,43 @@
+body {
+  background: linear-gradient(to right, #aab9fa, #7885fa);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* Nav link style */
+.navbar-nav .nav-link {
+  color: #ffffff !important;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect on links */
+.navbar-nav .nav-link:hover {
+  color: #ffb347 !important; /* stylish orange/gold hover */
+  transform: scale(1.05);
+}
+
+.navbar-toggler-icon {
+  background-color: white;
+}
+
+.order-section h2 {
+  color: white;
+  font-weight: bold;
+}
+
+form {
+  background-color: #fff;
+}
+
+.form-label {
+  font-weight: 600;
+}
+
+.btn-danger {
+  background-color: #ff3e3e;
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: #d63031;
+  cursor: pointer;
+}

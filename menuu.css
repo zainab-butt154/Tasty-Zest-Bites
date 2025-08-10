@@ -1,0 +1,79 @@
+body {
+  background: url('https://www.transparenttextures.com/patterns/black-linen.png');
+  background-color: #111;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h3 {
+  font-weight: bold;
+}
+
+.orange {
+  color: orange;
+}
+
+.white {
+  color: white;
+}
+
+.section-title {
+  color: orange;
+  font-weight: bold;
+  margin-bottom: 15px;
+  margin-left: 100px;
+  text-transform: uppercase;
+}
+.menu-img {
+    height: 250px;
+    width: 280px;
+    margin-left: 40px;
+
+}
+.menu-section {
+  padding: 40px 0;
+  border-bottom: 1px solid #444;
+}
+
+
+/* Nav link style */
+.navbar-nav .nav-link {
+  color: #ffffff !important;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.navbar-toggler-icon {
+  background-color: white;
+}
+
+/* Hover effect on links */
+.navbar-nav .nav-link:hover {
+  color: #ffb347 !important;
+  transform: scale(1.05);
+}
+
+.menu-list {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  font-size: 1.1rem;
+}
+
+.menu-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px dashed #555;
+}
+
+@media (max-width: 768px) {
+  .menu-list li {
+    font-size: 1rem;
+  }
+  .menu-img {
+    max-width: 100%;
+  }
+}
